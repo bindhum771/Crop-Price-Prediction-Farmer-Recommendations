@@ -1,0 +1,10 @@
+Flask
+numpy
+pandas
+scikit-learn
+tensorflow
+river
+shap
+requests
+reportlab
+Pillow
