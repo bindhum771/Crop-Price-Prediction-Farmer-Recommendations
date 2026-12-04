@@ -30,8 +30,8 @@ ripeness_classes = ["rotten", "ripe", "unripe"]
 
 # ================= API KEYS =================
 
-WEATHER_KEY = "531fd7deb0bde20b7a4b4e31829aabe2"
-MANDI_KEY = "579b464db66ec23bdd0000016adb7e86cebe48c876a233e88f24d0a4"
+WEATHER_KEY = os.getenv("WEATHER_KEY")
+MANDI_KEY = os.getenv("MANDI_KEY")
 
 # ================= REPORT FILE =================
 
